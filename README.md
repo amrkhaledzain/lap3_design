@@ -57,9 +57,9 @@ ros2 run pick_place_control pick_and_place_server --ros-args \
 In another terminal, source ROS 2 and the built workspace, then run the example from the assignment:
 
 ```bash
-ros2 action send_goal /pick_and_place pick_place_interfaces/action/PickAndPlace \
-  "{pick_pose: {position: {x: 0.1, y: 0.0, z: 0.2}, orientation: {w: 1.0}}, drop_pose: {position: {x: 0.2, y: 0.1, z: 0.05}, orientation: {w: 1.0}}}" \
-  --feedback
+ros2 action send_goal /pick_and_place pick_place_interfaces/action/PickAndPlace "{pick_pose: {position: {x: 0.25, y: 0.10, z: 0.15}}, drop_pose: {position: {x: 0.20, y: -0.15, z: 0.20}}}" --feedback
+
+
 ```
 
 Expected sequence:
